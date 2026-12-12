@@ -1,0 +1,6662 @@
+{
+  "development_batches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "test_batches": [
+    9,
+    10
+  ],
+  "development_samples": 9840,
+  "folds": [
+    {
+      "train_batches": [
+        1,
+        2
+      ],
+      "validation_batch": 3,
+      "missing_validation_gases": [
+        "Toluene"
+      ]
+    },
+    {
+      "train_batches": [
+        1,
+        2,
+        3
+      ],
+      "validation_batch": 4,
+      "missing_validation_gases": [
+        "Toluene"
+      ]
+    },
+    {
+      "train_batches": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "validation_batch": 5,
+      "missing_validation_gases": [
+        "Toluene"
+      ]
+    },
+    {
+      "train_batches": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "validation_batch": 6,
+      "missing_validation_gases": []
+    },
+    {
+      "train_batches": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "validation_batch": 7,
+      "missing_validation_gases": []
+    },
+    {
+      "train_batches": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "validation_batch": 8,
+      "missing_validation_gases": []
+    }
+  ],
+  "label_policy": "Macro F1 averages only classes with true samples in the evaluated block. Predictions into absent classes still count as misses for the true class. The confusion matrix and class report always show all six classes.",
+  "feature_columns": [
+    "feature_1",
+    "feature_2",
+    "feature_3",
+    "feature_4",
+    "feature_5",
+    "feature_6",
+    "feature_7",
+    "feature_8",
+    "feature_9",
+    "feature_10",
+    "feature_11",
+    "feature_12",
+    "feature_13",
+    "feature_14",
+    "feature_15",
+    "feature_16",
+    "feature_17",
+    "feature_18",
+    "feature_19",
+    "feature_20",
+    "feature_21",
+    "feature_22",
+    "feature_23",
+    "feature_24",
+    "feature_25",
+    "feature_26",
+    "feature_27",
+    "feature_28",
+    "feature_29",
+    "feature_30",
+    "feature_31",
+    "feature_32",
+    "feature_33",
+    "feature_34",
+    "feature_35",
+    "feature_36",
+    "feature_37",
+    "feature_38",
+    "feature_39",
+    "feature_40",
+    "feature_41",
+    "feature_42",
+    "feature_43",
+    "feature_44",
+    "feature_45",
+    "feature_46",
+    "feature_47",
+    "feature_48",
+    "feature_49",
+    "feature_50",
+    "feature_51",
+    "feature_52",
+    "feature_53",
+    "feature_54",
+    "feature_55",
+    "feature_56",
+    "feature_57",
+    "feature_58",
+    "feature_59",
+    "feature_60",
+    "feature_61",
+    "feature_62",
+    "feature_63",
+    "feature_64",
+    "feature_65",
+    "feature_66",
+    "feature_67",
+    "feature_68",
+    "feature_69",
+    "feature_70",
+    "feature_71",
+    "feature_72",
+    "feature_73",
+    "feature_74",
+    "feature_75",
+    "feature_76",
+    "feature_77",
+    "feature_78",
+    "feature_79",
+    "feature_80",
+    "feature_81",
+    "feature_82",
+    "feature_83",
+    "feature_84",
+    "feature_85",
+    "feature_86",
+    "feature_87",
+    "feature_88",
+    "feature_89",
+    "feature_90",
+    "feature_91",
+    "feature_92",
+    "feature_93",
+    "feature_94",
+    "feature_95",
+    "feature_96",
+    "feature_97",
+    "feature_98",
+    "feature_99",
+    "feature_100",
+    "feature_101",
+    "feature_102",
+    "feature_103",
+    "feature_104",
+    "feature_105",
+    "feature_106",
+    "feature_107",
+    "feature_108",
+    "feature_109",
+    "feature_110",
+    "feature_111",
+    "feature_112",
+    "feature_113",
+    "feature_114",
+    "feature_115",
+    "feature_116",
+    "feature_117",
+    "feature_118",
+    "feature_119",
+    "feature_120",
+    "feature_121",
+    "feature_122",
+    "feature_123",
+    "feature_124",
+    "feature_125",
+    "feature_126",
+    "feature_127",
+    "feature_128"
+  ],
+  "selection_policy": "Equal fold weights. Exclude dummy baselines. Prefer smaller K and first listed model on ties.",
+  "knn_search": {
+    "best_k": 5,
+    "scores": [
+      {
+        "k": 1,
+        "mean_macro_f1": 0.7888129758952537,
+        "fold_macro_f1": [
+          0.9116353642535457,
+          0.727012449248474,
+          0.8873323742630672,
+          0.5711936329618111,
+          0.7759303152432072,
+          0.8597737194014172
+        ]
+      },
+      {
+        "k": 3,
+        "mean_macro_f1": 0.8034519981095709,
+        "fold_macro_f1": [
+          0.9029803098661027,
+          0.7404943619229334,
+          0.8774429610793246,
+          0.6058859999737307,
+          0.7900110880710359,
+          0.9038972677442979
+        ]
+      },
+      {
+        "k": 5,
+        "mean_macro_f1": 0.8046699252651361,
+        "fold_macro_f1": [
+          0.8968696055624411,
+          0.7551034959438321,
+          0.8696386741244675,
+          0.6068292850960944,
+          0.7949446339288787,
+          0.9046338569351029
+        ]
+      },
+      {
+        "k": 7,
+        "mean_macro_f1": 0.8014277223006941,
+        "fold_macro_f1": [
+          0.8958056628840444,
+          0.7570029349532456,
+          0.8551226551226551,
+          0.6047464902055643,
+          0.8015500662220129,
+          0.8943385244166424
+        ]
+      },
+      {
+        "k": 9,
+        "mean_macro_f1": 0.7905023756491115,
+        "fold_macro_f1": [
+          0.8687511296187298,
+          0.7277365491651206,
+          0.8511060575332999,
+          0.6037885612776593,
+          0.8066262392308515,
+          0.8850057170690083
+        ]
+      },
+      {
+        "k": 11,
+        "mean_macro_f1": 0.7908459597693543,
+        "fold_macro_f1": [
+          0.8659934856926075,
+          0.7271128595996535,
+          0.8457085300584447,
+          0.6044603482567507,
+          0.8147865727779328,
+          0.887013962230737
+        ]
+      },
+      {
+        "k": 15,
+        "mean_macro_f1": 0.791332384820131,
+        "fold_macro_f1": [
+          0.8672510866190736,
+          0.7239346400519608,
+          0.8361178632022662,
+          0.6058592881124559,
+          0.8213632103343301,
+          0.8934682206006997
+        ]
+      },
+      {
+        "k": 21,
+        "mean_macro_f1": 0.7642956715213917,
+        "fold_macro_f1": [
+          0.8676801473280478,
+          0.7321238059669188,
+          0.790850390775703,
+          0.5998146831224727,
+          0.8281952009359569,
+          0.7671098009992513
+        ]
+      },
+      {
+        "k": 31,
+        "mean_macro_f1": 0.7369110403635766,
+        "fold_macro_f1": [
+          0.8670244884706813,
+          0.7259905174190888,
+          0.7859845243189273,
+          0.5969046670719999,
+          0.8185857508479978,
+          0.6269762940527643
+        ]
+      }
+    ]
+  },
+  "selected_classifier": "SVM (scaled)",
+  "selected_regressor": "SVR",
+  "validation_classification": {
+    "Logistic regression": {
+      "mean_score": 0.8289867079602843,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.8504140963032543,
+          "confusion_matrix": [
+            [
+              168,
+              1,
+              0,
+              196,
+              0,
+              0
+            ],
+            [
+              5,
+              485,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              215,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              1,
+              0,
+              229,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              5,
+              0,
+              263,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8936170212765957,
+              "recall": 0.4602739726027397,
+              "f1-score": 0.6075949367088608,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.9938524590163934,
+              "recall": 0.9897959183673469,
+              "f1-score": 0.9918200408997955,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.9772727272727273,
+              "recall": 0.9953703703703703,
+              "f1-score": 0.9862385321100917,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.5388235294117647,
+              "recall": 0.9541666666666667,
+              "f1-score": 0.6887218045112782,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.9563636363636364,
+              "f1-score": 0.9776951672862454,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8575031525851198,
+            "macro avg": {
+              "precision": 0.7339276228295802,
+              "recall": 0.7259950940617933,
+              "f1-score": 0.7086784135860452,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.9007354816101657,
+              "recall": 0.8575031525851198,
+              "f1-score": 0.8543196084248663,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.7711607633558852,
+          "confusion_matrix": [
+            [
+              38,
+              0,
+              0,
+              2,
+              24,
+              0
+            ],
+            [
+              3,
+              39,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              0,
+              20,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8260869565217391,
+              "recall": 0.59375,
+              "f1-score": 0.6909090909090909,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.9069767441860465,
+              "f1-score": 0.9512195121951219,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.9090909090909091,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.7692307692307693,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.2857142857142857,
+              "recall": 1.0,
+              "f1-score": 0.4444444444444444,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.7515527950310559,
+            "macro avg": {
+              "precision": 0.6701486918878223,
+              "recall": 0.694565568475452,
+              "f1-score": 0.6426339694632377,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.860688595768261,
+              "recall": 0.7515527950310559,
+              "f1-score": 0.7796948897691209,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.9801114100387445,
+          "confusion_matrix": [
+            [
+              28,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              61,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9655172413793104,
+              "recall": 1.0,
+              "f1-score": 0.9824561403508771,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1-score": 0.9743589743589743,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.9574468085106383,
+              "recall": 0.9782608695652174,
+              "f1-score": 0.967741935483871,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.9838709677419355,
+              "recall": 0.9682539682539683,
+              "f1-score": 0.976,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9796954314720813,
+            "macro avg": {
+              "precision": 0.8178058362719808,
+              "recall": 0.8160858063031976,
+              "f1-score": 0.8167595083656204,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.9800046036439187,
+              "recall": 0.9796954314720813,
+              "f1-score": 0.97969583984397,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.6558650065729924,
+          "confusion_matrix": [
+            [
+              505,
+              0,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              566,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              101,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              29,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              22,
+              580,
+              0
+            ],
+            [
+              36,
+              0,
+              0,
+              425,
+              6,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9148550724637681,
+              "recall": 0.9824902723735408,
+              "f1-score": 0.9474671669793621,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.9860627177700348,
+              "f1-score": 0.9929824561403509,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 0.9099099099099099,
+              "recall": 0.9181818181818182,
+              "f1-score": 0.9140271493212669,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.06092436974789916,
+              "recall": 1.0,
+              "f1-score": 0.11485148514851486,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.9747899159663865,
+              "recall": 0.9570957095709571,
+              "f1-score": 0.9658617818484596,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 467.0
+            },
+            "accuracy": 0.7743478260869565,
+            "macro avg": {
+              "precision": 0.6434132113479939,
+              "recall": 0.8073050863160586,
+              "f1-score": 0.6558650065729924,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.7551369970151245,
+              "recall": 0.7743478260869565,
+              "f1-score": 0.7591982491072898,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.8263977468379266,
+          "confusion_matrix": [
+            [
+              649,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              661,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              49,
+              309,
+              0,
+              2,
+              0
+            ],
+            [
+              17,
+              366,
+              85,
+              242,
+              34,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              629,
+              0
+            ],
+            [
+              2,
+              35,
+              9,
+              0,
+              1,
+              521
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9715568862275449,
+              "recall": 1.0,
+              "f1-score": 0.9855732725892179,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.5944244604316546,
+              "recall": 0.9984894259818731,
+              "f1-score": 0.7452085682074409,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.7667493796526055,
+              "recall": 0.8583333333333333,
+              "f1-score": 0.8099606815203145,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.32526881720430106,
+              "f1-score": 0.4908722109533469,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.9430284857571214,
+              "recall": 0.9984126984126984,
+              "f1-score": 0.9699306090979183,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 1.0,
+              "recall": 0.9172535211267606,
+              "f1-score": 0.9568411386593205,
+              "support": 568.0
+            },
+            "accuracy": 0.8333794630500969,
+            "macro avg": {
+              "precision": 0.8792932020114878,
+              "recall": 0.8496262993431611,
+              "f1-score": 0.8263977468379266,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.8874030264792019,
+              "recall": 0.8333794630500969,
+              "f1-score": 0.8149188892473054,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.8899712246529033,
+          "confusion_matrix": [
+            [
+              26,
+              0,
+              0,
+              1,
+              0,
+              3
+            ],
+            [
+              0,
+              27,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              27,
+              0,
+              9,
+              4
+            ],
+            [
+              0,
+              0,
+              0,
+              33,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              140,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              17
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 1.0,
+              "recall": 0.8666666666666667,
+              "f1-score": 0.9285714285714286,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1-score": 0.9473684210526315,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 0.9,
+              "recall": 0.675,
+              "f1-score": 0.7714285714285715,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.8918918918918919,
+              "recall": 1.0,
+              "f1-score": 0.9428571428571428,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.9395973154362416,
+              "recall": 0.9790209790209791,
+              "f1-score": 0.958904109589041,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.68,
+              "recall": 0.9444444444444444,
+              "f1-score": 0.7906976744186046,
+              "support": 18.0
+            },
+            "accuracy": 0.9183673469387755,
+            "macro avg": {
+              "precision": 0.9019148678880221,
+              "recall": 0.8941886816886817,
+              "f1-score": 0.8899712246529033,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.9252886004755613,
+              "recall": 0.9183673469387755,
+              "f1-score": 0.9170254077242113,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "Logistic regression + PCA": {
+      "mean_score": 0.8266896221336385,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.8663245370794244,
+          "confusion_matrix": [
+            [
+              192,
+              1,
+              0,
+              172,
+              0,
+              0
+            ],
+            [
+              5,
+              485,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              215,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              3,
+              0,
+              227,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              5,
+              0,
+              264,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9056603773584906,
+              "recall": 0.5260273972602739,
+              "f1-score": 0.6655112651646448,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.9897959183673469,
+              "recall": 0.9897959183673469,
+              "f1-score": 0.9897959183673469,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.9772727272727273,
+              "recall": 0.9953703703703703,
+              "f1-score": 0.9862385321100917,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.568922305764411,
+              "recall": 0.9458333333333333,
+              "f1-score": 0.7104851330203443,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.96,
+              "f1-score": 0.9795918367346939,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8720050441361917,
+            "macro avg": {
+              "precision": 0.7402752214604958,
+              "recall": 0.7361711698885541,
+              "f1-score": 0.7219371142328536,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.9068085121123687,
+              "recall": 0.8720050441361917,
+              "f1-score": 0.8706452217829752,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.7601424177101751,
+          "confusion_matrix": [
+            [
+              37,
+              0,
+              0,
+              3,
+              24,
+              0
+            ],
+            [
+              2,
+              38,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              0,
+              20,
+              6,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8809523809523809,
+              "recall": 0.578125,
+              "f1-score": 0.6981132075471698,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 0.9743589743589743,
+              "recall": 0.8837209302325582,
+              "f1-score": 0.926829268292683,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.8695652173913043,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.7547169811320755,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.26666666666666666,
+              "recall": 1.0,
+              "f1-score": 0.42105263157894735,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.7391304347826086,
+            "macro avg": {
+              "precision": 0.6652572065615544,
+              "recall": 0.6880854328165373,
+              "f1-score": 0.6334520147584792,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.8668654956529652,
+              "recall": 0.7391304347826086,
+              "f1-score": 0.7715965517547445,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.9801114100387445,
+          "confusion_matrix": [
+            [
+              28,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              61,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9655172413793104,
+              "recall": 1.0,
+              "f1-score": 0.9824561403508771,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1-score": 0.9743589743589743,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.9574468085106383,
+              "recall": 0.9782608695652174,
+              "f1-score": 0.967741935483871,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.9838709677419355,
+              "recall": 0.9682539682539683,
+              "f1-score": 0.976,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9796954314720813,
+            "macro avg": {
+              "precision": 0.8178058362719808,
+              "recall": 0.8160858063031976,
+              "f1-score": 0.8167595083656204,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.9800046036439187,
+              "recall": 0.9796954314720813,
+              "f1-score": 0.97969583984397,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.6696057410743516,
+          "confusion_matrix": [
+            [
+              514,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              567,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              101,
+              0,
+              9,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              27,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              599,
+              0
+            ],
+            [
+              10,
+              0,
+              0,
+              448,
+              9,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9643527204502814,
+              "recall": 1.0,
+              "f1-score": 0.9818529130850048,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 0.9982394366197183,
+              "recall": 0.9878048780487805,
+              "f1-score": 0.9929947460595446,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.9181818181818182,
+              "f1-score": 0.957345971563981,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.056133056133056136,
+              "recall": 0.9310344827586207,
+              "f1-score": 0.10588235294117647,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.9708265802269044,
+              "recall": 0.9884488448844885,
+              "f1-score": 0.9795584627964022,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 467.0
+            },
+            "accuracy": 0.7860869565217391,
+            "macro avg": {
+              "precision": 0.6649252989049933,
+              "recall": 0.8042450039789513,
+              "f1-score": 0.6696057410743516,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.768963261381098,
+              "recall": 0.7860869565217391,
+              "f1-score": 0.7724532413590534,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.7970357411801302,
+          "confusion_matrix": [
+            [
+              649,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              661,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              38,
+              320,
+              0,
+              2,
+              0
+            ],
+            [
+              52,
+              196,
+              195,
+              283,
+              18,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              629,
+              0
+            ],
+            [
+              16,
+              33,
+              37,
+              0,
+              83,
+              399
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.905160390516039,
+              "recall": 1.0,
+              "f1-score": 0.9502196193265008,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.7115177610333692,
+              "recall": 0.9984894259818731,
+              "f1-score": 0.830923947203017,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.5797101449275363,
+              "recall": 0.8888888888888888,
+              "f1-score": 0.7017543859649122,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.3803763440860215,
+              "f1-score": 0.5511197663096398,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.8581173260572987,
+              "recall": 0.9984126984126984,
+              "f1-score": 0.9229640498899486,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 1.0,
+              "recall": 0.7024647887323944,
+              "f1-score": 0.8252326783867632,
+              "support": 568.0
+            },
+            "accuracy": 0.8140049820094105,
+            "macro avg": {
+              "precision": 0.8424176037557073,
+              "recall": 0.828105357683646,
+              "f1-score": 0.7970357411801302,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.8634883528477749,
+              "recall": 0.8140049820094105,
+              "f1-score": 0.7970186503812303,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.8869178857190055,
+          "confusion_matrix": [
+            [
+              25,
+              0,
+              0,
+              2,
+              0,
+              3
+            ],
+            [
+              0,
+              27,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              27,
+              0,
+              12,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              31,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              140,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              17
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9615384615384616,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.8928571428571429,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.9,
+              "f1-score": 0.9473684210526315,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.675,
+              "f1-score": 0.8059701492537313,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.8378378378378378,
+              "recall": 0.9393939393939394,
+              "f1-score": 0.8857142857142857,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.9032258064516129,
+              "recall": 0.9790209790209791,
+              "f1-score": 0.9395973154362416,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.7727272727272727,
+              "recall": 0.9444444444444444,
+              "f1-score": 0.85,
+              "support": 18.0
+            },
+            "accuracy": 0.9081632653061225,
+            "macro avg": {
+              "precision": 0.9125548964258642,
+              "recall": 0.8785321160321161,
+              "f1-score": 0.8869178857190055,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.9168883800220207,
+              "recall": 0.9081632653061225,
+              "f1-score": 0.9059066681067907,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "Gaussian Naive Bayes": {
+      "mean_score": 0.5872895432436437,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.8115860268642008,
+          "confusion_matrix": [
+            [
+              277,
+              0,
+              0,
+              88,
+              0,
+              0
+            ],
+            [
+              5,
+              417,
+              68,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              194,
+              21,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              22,
+              216,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              4,
+              31,
+              185,
+              45
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9389830508474576,
+              "recall": 0.7589041095890411,
+              "f1-score": 0.8393939393939394,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.8510204081632653,
+              "f1-score": 0.9195148842337376,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.6736111111111112,
+              "recall": 0.8981481481481481,
+              "f1-score": 0.7698412698412699,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.6067415730337079,
+              "recall": 0.9,
+              "f1-score": 0.7248322147651006,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.6727272727272727,
+              "f1-score": 0.8043478260869565,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8127364438839849,
+            "macro avg": {
+              "precision": 0.7032226224987128,
+              "recall": 0.680133323104621,
+              "f1-score": 0.6763216890535007,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.8819967156919369,
+              "recall": 0.8127364438839849,
+              "f1-score": 0.831262408043235,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.8076766610872571,
+          "confusion_matrix": [
+            [
+              60,
+              0,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              6,
+              37,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              21,
+              0,
+              0,
+              9,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.6896551724137931,
+              "recall": 0.9375,
+              "f1-score": 0.7947019867549668,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.8604651162790697,
+              "f1-score": 0.925,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.3,
+              "f1-score": 0.46153846153846156,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1-score": 0.8571428571428571,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8074534161490683,
+            "macro avg": {
+              "precision": 0.7399425287356323,
+              "recall": 0.6829941860465115,
+              "f1-score": 0.6730638842393809,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.8579995716427501,
+              "recall": 0.8074534161490683,
+              "f1-score": 0.7873776104607827,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.864794946104773,
+          "confusion_matrix": [
+            [
+              28,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              17,
+              2,
+              1,
+              0
+            ],
+            [
+              12,
+              0,
+              0,
+              34,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              10,
+              50,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.6511627906976745,
+              "recall": 1.0,
+              "f1-score": 0.7887323943661971,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.85,
+              "f1-score": 0.918918918918919,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.7391304347826086,
+              "recall": 0.7391304347826086,
+              "f1-score": 0.7391304347826086,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.9803921568627451,
+              "recall": 0.7936507936507936,
+              "f1-score": 0.8771929824561403,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8578680203045685,
+            "macro avg": {
+              "precision": 0.728447563723838,
+              "recall": 0.7304635380722337,
+              "f1-score": 0.7206624550873109,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.8832348427506995,
+              "recall": 0.8578680203045685,
+              "f1-score": 0.861553519367354,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.38248135366216046,
+          "confusion_matrix": [
+            [
+              241,
+              0,
+              50,
+              223,
+              0,
+              0
+            ],
+            [
+              51,
+              472,
+              50,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              101,
+              6,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              28,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              168,
+              150,
+              133,
+              151
+            ],
+            [
+              1,
+              0,
+              67,
+              398,
+              0,
+              1
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8114478114478114,
+              "recall": 0.4688715953307393,
+              "f1-score": 0.594327990135635,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.8222996515679443,
+              "f1-score": 0.9024856596558317,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 0.2311212814645309,
+              "recall": 0.9181818181818182,
+              "f1-score": 0.3692870201096892,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.034739454094292806,
+              "recall": 0.9655172413793104,
+              "f1-score": 0.06706586826347305,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.9779411764705882,
+              "recall": 0.21947194719471946,
+              "f1-score": 0.3584905660377358,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.006578947368421052,
+              "recall": 0.0021413276231263384,
+              "f1-score": 0.0032310177705977385,
+              "support": 467.0
+            },
+            "accuracy": 0.42434782608695654,
+            "macro avg": {
+              "precision": 0.5103047784742741,
+              "recall": 0.5660805968796098,
+              "f1-score": 0.38248135366216046,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.7013998615548857,
+              "recall": 0.42434782608695654,
+              "f1-score": 0.4716660896876555,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.5382485000539727,
+          "confusion_matrix": [
+            [
+              329,
+              0,
+              135,
+              185,
+              0,
+              0
+            ],
+            [
+              30,
+              466,
+              165,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              356,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              185,
+              273,
+              0,
+              286
+            ],
+            [
+              10,
+              0,
+              8,
+              304,
+              123,
+              185
+            ],
+            [
+              0,
+              0,
+              103,
+              76,
+              0,
+              389
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8915989159891599,
+              "recall": 0.5069337442218799,
+              "f1-score": 0.6463654223968566,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.9957264957264957,
+              "recall": 0.7039274924471299,
+              "f1-score": 0.8247787610619469,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.3739495798319328,
+              "recall": 0.9888888888888889,
+              "f1-score": 0.5426829268292683,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.3253873659117998,
+              "recall": 0.36693548387096775,
+              "f1-score": 0.344914718888187,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.19523809523809524,
+              "f1-score": 0.32669322709163345,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 0.45127610208816704,
+              "recall": 0.6848591549295775,
+              "f1-score": 0.544055944055944,
+              "support": 568.0
+            },
+            "accuracy": 0.5358427899252699,
+            "macro avg": {
+              "precision": 0.6729897432579258,
+              "recall": 0.5744638099327565,
+              "f1-score": 0.5382485000539727,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.6921819849465427,
+              "recall": 0.5358427899252699,
+              "f1-score": 0.5348235850432942,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.1189497716894977,
+          "confusion_matrix": [
+            [
+              0,
+              4,
+              21,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              24,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              0,
+              25,
+              1,
+              2,
+              12
+            ],
+            [
+              1,
+              0,
+              15,
+              3,
+              0,
+              14
+            ],
+            [
+              2,
+              0,
+              0,
+              3,
+              1,
+              137
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              17
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 0.29411764705882354,
+              "recall": 0.625,
+              "f1-score": 0.4,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.25,
+              "recall": 0.09090909090909091,
+              "f1-score": 0.13333333333333333,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.3333333333333333,
+              "recall": 0.006993006993006993,
+              "f1-score": 0.0136986301369863,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.0913978494623656,
+              "recall": 0.9444444444444444,
+              "f1-score": 0.16666666666666666,
+              "support": 18.0
+            },
+            "accuracy": 0.1564625850340136,
+            "macro avg": {
+              "precision": 0.16147480497575376,
+              "recall": 0.2778910903910904,
+              "f1-score": 0.1189497716894977,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.23580453686851086,
+              "recall": 0.1564625850340136,
+              "f1-score": 0.08625477588295592,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "KNN (scaled)": {
+      "mean_score": 0.8046699252651361,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.8968696055624411,
+          "confusion_matrix": [
+            [
+              239,
+              1,
+              0,
+              125,
+              0,
+              0
+            ],
+            [
+              0,
+              490,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              1,
+              210,
+              2,
+              0,
+              0
+            ],
+            [
+              4,
+              1,
+              0,
+              235,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              5,
+              0,
+              257,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9227799227799228,
+              "recall": 0.6547945205479452,
+              "f1-score": 0.7660256410256411,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.9939148073022313,
+              "recall": 1.0,
+              "f1-score": 0.9969481180061037,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.9767441860465116,
+              "recall": 0.9722222222222222,
+              "f1-score": 0.974477958236659,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.649171270718232,
+              "recall": 0.9791666666666666,
+              "f1-score": 0.7807308970099668,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.9345454545454546,
+              "f1-score": 0.9661654135338346,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9022698612862547,
+            "macro avg": {
+              "precision": 0.7571016978078163,
+              "recall": 0.756788143997048,
+              "f1-score": 0.7473913379687009,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.9240925451142418,
+              "recall": 0.9022698612862547,
+              "f1-score": 0.9026873138591832,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.7551034959438321,
+          "confusion_matrix": [
+            [
+              34,
+              20,
+              0,
+              0,
+              10,
+              0
+            ],
+            [
+              0,
+              43,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              0,
+              18,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 1.0,
+              "recall": 0.53125,
+              "f1-score": 0.6938775510204082,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 0.5584415584415584,
+              "recall": 1.0,
+              "f1-score": 0.7166666666666667,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.9090909090909091,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.6,
+              "f1-score": 0.75,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.5454545454545454,
+              "recall": 1.0,
+              "f1-score": 0.7058823529411765,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.7267080745341615,
+            "macro avg": {
+              "precision": 0.683982683982684,
+              "recall": 0.6607638888888889,
+              "f1-score": 0.6292529132865268,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.8481890780027426,
+              "recall": 0.7267080745341615,
+              "f1-score": 0.7273571992320361,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.8696386741244675,
+          "confusion_matrix": [
+            [
+              26,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              46,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              29,
+              33,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9629629629629629,
+              "recall": 0.9285714285714286,
+              "f1-score": 0.9454545454545454,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1-score": 0.9743589743589743,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.5974025974025974,
+              "recall": 1.0,
+              "f1-score": 0.7479674796747967,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.9705882352941176,
+              "recall": 0.5238095238095238,
+              "f1-score": 0.6804123711340206,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8324873096446701,
+            "macro avg": {
+              "precision": 0.7551589659432797,
+              "recall": 0.7337301587301588,
+              "f1-score": 0.7246988951037229,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.8913225445025982,
+              "recall": 0.8324873096446701,
+              "f1-score": 0.8285908132304096,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.6068292850960944,
+          "confusion_matrix": [
+            [
+              332,
+              11,
+              0,
+              159,
+              12,
+              0
+            ],
+            [
+              2,
+              572,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              101,
+              2,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              29,
+              0,
+              0
+            ],
+            [
+              28,
+              0,
+              0,
+              68,
+              510,
+              0
+            ],
+            [
+              55,
+              0,
+              0,
+              412,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.7961630695443646,
+              "recall": 0.6459143968871596,
+              "f1-score": 0.7132116004296455,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 0.9811320754716981,
+              "recall": 0.9965156794425087,
+              "f1-score": 0.9887640449438202,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.9181818181818182,
+              "f1-score": 0.957345971563981,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.04328358208955224,
+              "recall": 1.0,
+              "f1-score": 0.08297567954220315,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.9640831758034026,
+              "recall": 0.8415841584158416,
+              "f1-score": 0.8986784140969163,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 467.0
+            },
+            "accuracy": 0.671304347826087,
+            "macro avg": {
+              "precision": 0.6307769838181696,
+              "recall": 0.7336993421545547,
+              "f1-score": 0.6068292850960944,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.7251683728191379,
+              "recall": 0.671304347826087,
+              "f1-score": 0.6897629543217755,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.7949446339288787,
+          "confusion_matrix": [
+            [
+              649,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              660,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              21,
+              321,
+              0,
+              18,
+              0
+            ],
+            [
+              134,
+              69,
+              0,
+              190,
+              131,
+              220
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              625,
+              4
+            ],
+            [
+              0,
+              35,
+              0,
+              0,
+              59,
+              474
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8288633461047255,
+              "recall": 1.0,
+              "f1-score": 0.9064245810055865,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.8396946564885496,
+              "recall": 0.9969788519637462,
+              "f1-score": 0.9116022099447514,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.8916666666666667,
+              "f1-score": 0.9427312775330396,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.2553763440860215,
+              "f1-score": 0.4068522483940043,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.7485029940119761,
+              "recall": 0.9920634920634921,
+              "f1-score": 0.8532423208191127,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 0.6790830945558739,
+              "recall": 0.8345070422535211,
+              "f1-score": 0.7488151658767772,
+              "support": 568.0
+            },
+            "accuracy": 0.8079158593966234,
+            "macro avg": {
+              "precision": 0.8493573485268541,
+              "recall": 0.8284320661722412,
+              "f1-score": 0.7949446339288787,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.8455815826605779,
+              "recall": 0.8079158593966234,
+              "f1-score": 0.7740662123186092,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.9046338569351029,
+          "confusion_matrix": [
+            [
+              30,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              25,
+              0,
+              3,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              27,
+              1,
+              9,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              32,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              141,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              17
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.967741935483871,
+              "recall": 1.0,
+              "f1-score": 0.9836065573770492,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.9090909090909091,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.675,
+              "f1-score": 0.8059701492537313,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.8421052631578947,
+              "recall": 0.9696969696969697,
+              "f1-score": 0.9014084507042254,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.9276315789473685,
+              "recall": 0.986013986013986,
+              "f1-score": 0.9559322033898305,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.8095238095238095,
+              "recall": 0.9444444444444444,
+              "f1-score": 0.8717948717948718,
+              "support": 18.0
+            },
+            "accuracy": 0.9251700680272109,
+            "macro avg": {
+              "precision": 0.9245004311854905,
+              "recall": 0.901414788914789,
+              "f1-score": 0.9046338569351029,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.9321240684000984,
+              "recall": 0.9251700680272109,
+              "f1-score": 0.9223021143349689,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "Decision tree": {
+      "mean_score": 0.6472321094260595,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.840745013359463,
+          "confusion_matrix": [
+            [
+              231,
+              0,
+              0,
+              134,
+              0,
+              0
+            ],
+            [
+              5,
+              445,
+              40,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              11,
+              196,
+              2,
+              0,
+              0
+            ],
+            [
+              26,
+              2,
+              1,
+              211,
+              0,
+              0
+            ],
+            [
+              5,
+              0,
+              5,
+              4,
+              260,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.843065693430657,
+              "recall": 0.6328767123287671,
+              "f1-score": 0.7230046948356808,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.9716157205240175,
+              "recall": 0.9081632653061225,
+              "f1-score": 0.9388185654008439,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.8099173553719008,
+              "recall": 0.9074074074074074,
+              "f1-score": 0.8558951965065502,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.6011396011396012,
+              "recall": 0.8791666666666667,
+              "f1-score": 0.7140439932318104,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.9454545454545454,
+              "f1-score": 0.9719626168224299,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8467843631778058,
+            "macro avg": {
+              "precision": 0.7042897284110294,
+              "recall": 0.7121780995272515,
+              "f1-score": 0.7006208444662191,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.8688690631732618,
+              "recall": 0.8467843631778058,
+              "f1-score": 0.8495910788831366,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.6541936500411076,
+          "confusion_matrix": [
+            [
+              33,
+              2,
+              0,
+              1,
+              28,
+              0
+            ],
+            [
+              0,
+              43,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              15,
+              0,
+              0,
+              8,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.6875,
+              "recall": 0.515625,
+              "f1-score": 0.5892857142857143,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 0.9148936170212766,
+              "recall": 1.0,
+              "f1-score": 0.9555555555555556,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.9090909090909091,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.8888888888888888,
+              "recall": 0.26666666666666666,
+              "f1-score": 0.41025641025641024,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.2553191489361702,
+              "recall": 1.0,
+              "f1-score": 0.4067796610169492,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.6583850931677019,
+            "macro avg": {
+              "precision": 0.624433609141056,
+              "recall": 0.6026041666666667,
+              "f1-score": 0.5451613750342563,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.7768380247566186,
+              "recall": 0.6583850931677019,
+              "f1-score": 0.6639833152308149,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.7341930618401207,
+          "confusion_matrix": [
+            [
+              6,
+              0,
+              0,
+              12,
+              10,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              14,
+              5,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              0,
+              47,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.25,
+              "recall": 0.21428571428571427,
+              "f1-score": 0.23076923076923078,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.7,
+              "f1-score": 0.8235294117647058,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.7258064516129032,
+              "recall": 0.9782608695652174,
+              "f1-score": 0.8333333333333334,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.8245614035087719,
+              "recall": 0.746031746031746,
+              "f1-score": 0.7833333333333333,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.7715736040609137,
+            "macro avg": {
+              "precision": 0.6333946425202791,
+              "recall": 0.606429721647113,
+              "f1-score": 0.6118275515334338,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.7732713969301838,
+              "recall": 0.7715736040609137,
+              "f1-score": 0.764545482386629,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.4411707587007579,
+          "confusion_matrix": [
+            [
+              47,
+              2,
+              9,
+              449,
+              7,
+              0
+            ],
+            [
+              51,
+              445,
+              31,
+              47,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              100,
+              2,
+              7,
+              0
+            ],
+            [
+              11,
+              0,
+              1,
+              17,
+              0,
+              0
+            ],
+            [
+              266,
+              0,
+              3,
+              22,
+              315,
+              0
+            ],
+            [
+              90,
+              0,
+              3,
+              324,
+              1,
+              49
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.10085836909871244,
+              "recall": 0.0914396887159533,
+              "f1-score": 0.09591836734693877,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 0.9955257270693513,
+              "recall": 0.7752613240418118,
+              "f1-score": 0.871694417238002,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 0.6802721088435374,
+              "recall": 0.9090909090909091,
+              "f1-score": 0.7782101167315175,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.019744483159117306,
+              "recall": 0.5862068965517241,
+              "f1-score": 0.038202247191011236,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.9545454545454546,
+              "recall": 0.5198019801980198,
+              "f1-score": 0.6730769230769231,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 1.0,
+              "recall": 0.10492505353319058,
+              "f1-score": 0.18992248062015504,
+              "support": 467.0
+            },
+            "accuracy": 0.4230434782608696,
+            "macro avg": {
+              "precision": 0.6251576904526955,
+              "recall": 0.49778764202193476,
+              "f1-score": 0.4411707587007579,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.7583174071710846,
+              "recall": 0.4230434782608696,
+              "f1-score": 0.492584360067032,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.657671654377872,
+          "confusion_matrix": [
+            [
+              534,
+              20,
+              2,
+              91,
+              2,
+              0
+            ],
+            [
+              53,
+              508,
+              93,
+              3,
+              1,
+              4
+            ],
+            [
+              41,
+              43,
+              274,
+              0,
+              2,
+              0
+            ],
+            [
+              81,
+              29,
+              14,
+              173,
+              241,
+              206
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              617,
+              11
+            ],
+            [
+              72,
+              5,
+              0,
+              3,
+              168,
+              320
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.6828644501278772,
+              "recall": 0.8228043143297381,
+              "f1-score": 0.7463312368972747,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.8396694214876033,
+              "recall": 0.7673716012084593,
+              "f1-score": 0.8018942383583267,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.7135416666666666,
+              "recall": 0.7611111111111111,
+              "f1-score": 0.7365591397849462,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.6407407407407407,
+              "recall": 0.2325268817204301,
+              "f1-score": 0.34122287968441817,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.5984481086323957,
+              "recall": 0.9793650793650793,
+              "f1-score": 0.7429259482239615,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 0.5914972273567468,
+              "recall": 0.5633802816901409,
+              "f1-score": 0.5770964833183048,
+              "support": 568.0
+            },
+            "accuracy": 0.6714641572100747,
+            "macro avg": {
+              "precision": 0.677793602502005,
+              "recall": 0.6877598782374932,
+              "f1-score": 0.657671654377872,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.676894278949886,
+              "recall": 0.6714641572100747,
+              "f1-score": 0.6449178580828188,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.5554185182370358,
+          "confusion_matrix": [
+            [
+              30,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              20,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              31,
+              1,
+              8,
+              0
+            ],
+            [
+              0,
+              0,
+              21,
+              6,
+              1,
+              5
+            ],
+            [
+              2,
+              0,
+              1,
+              1,
+              138,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              16,
+              0,
+              2
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9375,
+              "recall": 1.0,
+              "f1-score": 0.967741935483871,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.5,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 0.4246575342465753,
+              "recall": 0.775,
+              "f1-score": 0.5486725663716814,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.25,
+              "recall": 0.18181818181818182,
+              "f1-score": 0.21052631578947367,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.9387755102040817,
+              "recall": 0.965034965034965,
+              "f1-score": 0.9517241379310345,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.25,
+              "recall": 0.1111111111111111,
+              "f1-score": 0.15384615384615385,
+              "support": 18.0
+            },
+            "accuracy": 0.7380952380952381,
+            "macro avg": {
+              "precision": 0.6334888407417761,
+              "recall": 0.5610495985495986,
+              "f1-score": 0.5554185182370358,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.7554632630239684,
+              "recall": 0.7380952380952381,
+              "f1-score": 0.7203820123598801,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "SVM (scaled)": {
+      "mean_score": 0.867249569894481,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.9312918434353102,
+          "confusion_matrix": [
+            [
+              307,
+              1,
+              0,
+              57,
+              0,
+              0
+            ],
+            [
+              5,
+              485,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              214,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              237,
+              0,
+              0
+            ],
+            [
+              31,
+              0,
+              5,
+              0,
+              239,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8898550724637682,
+              "recall": 0.8410958904109589,
+              "f1-score": 0.8647887323943662,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.9938524590163934,
+              "recall": 0.9897959183673469,
+              "f1-score": 0.9918200408997955,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.9771689497716894,
+              "recall": 0.9907407407407407,
+              "f1-score": 0.9839080459770115,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.8033898305084746,
+              "recall": 0.9875,
+              "f1-score": 0.8859813084112149,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.8690909090909091,
+              "f1-score": 0.9299610894941635,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9344262295081968,
+            "macro avg": {
+              "precision": 0.7773777186267209,
+              "recall": 0.7797039097683259,
+              "f1-score": 0.7760765361960918,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.939890831551089,
+              "recall": 0.9344262295081968,
+              "f1-score": 0.9347658631308099,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.901838022165388,
+          "confusion_matrix": [
+            [
+              59,
+              4,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              5,
+              38,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              0,
+              20,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.7972972972972973,
+              "recall": 0.921875,
+              "f1-score": 0.855072463768116,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 0.9047619047619048,
+              "recall": 0.8837209302325582,
+              "f1-score": 0.8941176470588236,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.8,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.9230769230769231,
+              "recall": 1.0,
+              "f1-score": 0.96,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8757763975155279,
+            "macro avg": {
+              "precision": 0.7708560208560208,
+              "recall": 0.745377099483204,
+              "f1-score": 0.7515316851378233,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.8882528696193291,
+              "recall": 0.8757763975155279,
+              "f1-score": 0.8738614689732227,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.9591585363155681,
+          "confusion_matrix": [
+            [
+              26,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              46,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              2,
+              58,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.896551724137931,
+              "recall": 0.9285714285714286,
+              "f1-score": 0.9122807017543859,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1-score": 0.9743589743589743,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.92,
+              "recall": 1.0,
+              "f1-score": 0.9583333333333334,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.9830508474576272,
+              "recall": 0.9206349206349206,
+              "f1-score": 0.9508196721311475,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9593908629441624,
+            "macro avg": {
+              "precision": 0.7999337619325931,
+              "recall": 0.7998677248677248,
+              "f1-score": 0.7992987802629735,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.9611962013486932,
+              "recall": 0.9593908629441624,
+              "f1-score": 0.9594721411872992,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.6333471984247794,
+          "confusion_matrix": [
+            [
+              473,
+              0,
+              12,
+              29,
+              0,
+              0
+            ],
+            [
+              51,
+              523,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              101,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              29,
+              0,
+              0
+            ],
+            [
+              17,
+              0,
+              0,
+              14,
+              575,
+              0
+            ],
+            [
+              39,
+              0,
+              0,
+              428,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8155172413793104,
+              "recall": 0.9202334630350194,
+              "f1-score": 0.8647166361974405,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.9111498257839721,
+              "f1-score": 0.9535095715587967,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 0.8938053097345132,
+              "recall": 0.9181818181818182,
+              "f1-score": 0.905829596412556,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.058,
+              "recall": 1.0,
+              "f1-score": 0.10964083175803403,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.9845890410958904,
+              "recall": 0.9488448844884488,
+              "f1-score": 0.9663865546218487,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 467.0
+            },
+            "accuracy": 0.7395652173913043,
+            "macro avg": {
+              "precision": 0.625318598701619,
+              "recall": 0.7830683319148765,
+              "f1-score": 0.6333471984247794,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.7347119152364658,
+              "recall": 0.7395652173913043,
+              "f1-score": 0.730534755177147,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.8779730668371561,
+          "confusion_matrix": [
+            [
+              649,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              662,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              29,
+              322,
+              0,
+              9,
+              0
+            ],
+            [
+              68,
+              130,
+              14,
+              402,
+              127,
+              3
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              629,
+              0
+            ],
+            [
+              21,
+              14,
+              2,
+              0,
+              26,
+              505
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8794037940379403,
+              "recall": 1.0,
+              "f1-score": 0.935832732516222,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.7918660287081339,
+              "recall": 1.0,
+              "f1-score": 0.8838451268357811,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.9526627218934911,
+              "recall": 0.8944444444444445,
+              "f1-score": 0.9226361031518625,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.5403225806451613,
+              "f1-score": 0.7015706806282722,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.7951959544879899,
+              "recall": 0.9984126984126984,
+              "f1-score": 0.8852920478536243,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 0.9940944881889764,
+              "recall": 0.8890845070422535,
+              "f1-score": 0.9386617100371747,
+              "support": 568.0
+            },
+            "accuracy": 0.8771104345419319,
+            "macro avg": {
+              "precision": 0.9022038312194219,
+              "recall": 0.8870440384240931,
+              "f1-score": 0.8779730668371561,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.8988447478095314,
+              "recall": 0.8771104345419319,
+              "f1-score": 0.8683842630333016,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.8998887521886839,
+          "confusion_matrix": [
+            [
+              30,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              25,
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              27,
+              0,
+              12,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              31,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              141,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              2,
+              0,
+              15
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8823529411764706,
+              "recall": 1.0,
+              "f1-score": 0.9375,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.9090909090909091,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 0.9642857142857143,
+              "recall": 0.675,
+              "f1-score": 0.7941176470588235,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.9393939393939394,
+              "recall": 0.9393939393939394,
+              "f1-score": 0.9393939393939394,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.8924050632911392,
+              "recall": 0.986013986013986,
+              "f1-score": 0.9368770764119602,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.9375,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.8823529411764706,
+              "support": 18.0
+            },
+            "accuracy": 0.9149659863945578,
+            "macro avg": {
+              "precision": 0.9359896096912106,
+              "recall": 0.8778457653457653,
+              "f1-score": 0.8998887521886839,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.9201732682222978,
+              "recall": 0.9149659863945578,
+              "f1-score": 0.9116265579019286,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "KNN (unscaled)": {
+      "mean_score": 0.7296196197465035,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.7743010275011148,
+          "confusion_matrix": [
+            [
+              110,
+              0,
+              0,
+              255,
+              0,
+              0
+            ],
+            [
+              0,
+              490,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              213,
+              1,
+              0,
+              0
+            ],
+            [
+              24,
+              0,
+              0,
+              216,
+              0,
+              0
+            ],
+            [
+              11,
+              2,
+              3,
+              41,
+              218,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.7586206896551724,
+              "recall": 0.3013698630136986,
+              "f1-score": 0.43137254901960786,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.9919028340080972,
+              "recall": 1.0,
+              "f1-score": 0.9959349593495935,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.9861111111111112,
+              "recall": 0.9861111111111112,
+              "f1-score": 0.9861111111111112,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.42105263157894735,
+              "recall": 0.9,
+              "f1-score": 0.5737051792828686,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.7927272727272727,
+              "f1-score": 0.8843813387423936,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.7862547288776797,
+            "macro avg": {
+              "precision": 0.6929478777255547,
+              "recall": 0.6633680411420136,
+              "f1-score": 0.645250856250929,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.8524473972049513,
+              "recall": 0.7862547288776797,
+              "f1-score": 0.7814333049530292,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.8251860217077608,
+          "confusion_matrix": [
+            [
+              34,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              43,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              9,
+              0,
+              20,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9714285714285714,
+              "recall": 0.53125,
+              "f1-score": 0.6868686868686869,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 0.5180722891566265,
+              "recall": 1.0,
+              "f1-score": 0.6825396825396826,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.9166666666666666,
+              "f1-score": 0.9565217391304348,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.8,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.7453416149068323,
+            "macro avg": {
+              "precision": 0.7482501434308663,
+              "recall": 0.6857638888888888,
+              "f1-score": 0.6876550180898007,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.8599288012743076,
+              "recall": 0.7453416149068323,
+              "f1-score": 0.750230206076817,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.9091112459867177,
+          "confusion_matrix": [
+            [
+              16,
+              0,
+              0,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              46,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              61,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 1.0,
+              "recall": 0.5714285714285714,
+              "f1-score": 0.7272727272727273,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1-score": 0.9743589743589743,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.7666666666666667,
+              "recall": 1.0,
+              "f1-score": 0.8679245283018868,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.9838709677419355,
+              "recall": 0.9682539682539683,
+              "f1-score": 0.976,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9238578680203046,
+            "macro avg": {
+              "precision": 0.7917562724014336,
+              "recall": 0.7482804232804233,
+              "f1-score": 0.7575927049889314,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.9403580590579117,
+              "recall": 0.9238578680203046,
+              "f1-score": 0.9201184982370693,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.5001610350554782,
+          "confusion_matrix": [
+            [
+              144,
+              6,
+              0,
+              364,
+              0,
+              0
+            ],
+            [
+              1,
+              527,
+              32,
+              14,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              101,
+              6,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              29,
+              0,
+              0
+            ],
+            [
+              41,
+              0,
+              0,
+              74,
+              491,
+              0
+            ],
+            [
+              50,
+              0,
+              0,
+              215,
+              202,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.6101694915254238,
+              "recall": 0.2801556420233463,
+              "f1-score": 0.384,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 0.9887429643527205,
+              "recall": 0.9181184668989547,
+              "f1-score": 0.952122854561879,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 0.7593984962406015,
+              "recall": 0.9181818181818182,
+              "f1-score": 0.831275720164609,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.04131054131054131,
+              "recall": 1.0,
+              "f1-score": 0.07934336525307797,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.7054597701149425,
+              "recall": 0.8102310231023102,
+              "f1-score": 0.7542242703533026,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 467.0
+            },
+            "accuracy": 0.5617391304347826,
+            "macro avg": {
+              "precision": 0.5175135439240384,
+              "recall": 0.6544478250344049,
+              "f1-score": 0.5001610350554782,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.6058287135463724,
+              "recall": 0.5617391304347826,
+              "f1-score": 0.5629111796361157,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.6605537396331467,
+          "confusion_matrix": [
+            [
+              532,
+              4,
+              0,
+              54,
+              50,
+              9
+            ],
+            [
+              0,
+              658,
+              3,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              158,
+              199,
+              0,
+              2,
+              0
+            ],
+            [
+              284,
+              69,
+              5,
+              248,
+              0,
+              138
+            ],
+            [
+              21,
+              1,
+              0,
+              30,
+              511,
+              67
+            ],
+            [
+              189,
+              0,
+              0,
+              100,
+              12,
+              267
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.5180136319376826,
+              "recall": 0.8197226502311248,
+              "f1-score": 0.6348448687350835,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.7393258426966293,
+              "recall": 0.9939577039274925,
+              "f1-score": 0.8479381443298969,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.961352657004831,
+              "recall": 0.5527777777777778,
+              "f1-score": 0.7019400352733686,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.5727482678983834,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.421410365335599,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.888695652173913,
+              "recall": 0.8111111111111111,
+              "f1-score": 0.8481327800829875,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 0.5550935550935551,
+              "recall": 0.47007042253521125,
+              "f1-score": 0.5090562440419447,
+              "support": 568.0
+            },
+            "accuracy": 0.6684195959036812,
+            "macro avg": {
+              "precision": 0.7058716011341657,
+              "recall": 0.6634954998193417,
+              "f1-score": 0.6605537396331467,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.6844748472165971,
+              "recall": 0.6684195959036812,
+              "f1-score": 0.6540394945839096,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.7084046485948025,
+          "confusion_matrix": [
+            [
+              8,
+              2,
+              0,
+              20,
+              0,
+              0
+            ],
+            [
+              0,
+              22,
+              8,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              29,
+              0,
+              9,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              32,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              140,
+              2
+            ],
+            [
+              1,
+              0,
+              0,
+              7,
+              0,
+              10
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.7272727272727273,
+              "recall": 0.26666666666666666,
+              "f1-score": 0.3902439024390244,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 0.8461538461538461,
+              "recall": 0.7333333333333333,
+              "f1-score": 0.7857142857142857,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 0.7837837837837838,
+              "recall": 0.725,
+              "f1-score": 0.7532467532467533,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.5423728813559322,
+              "recall": 0.9696969696969697,
+              "f1-score": 0.6956521739130435,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.9395973154362416,
+              "recall": 0.9790209790209791,
+              "f1-score": 0.958904109589041,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.8333333333333334,
+              "recall": 0.5555555555555556,
+              "f1-score": 0.6666666666666666,
+              "support": 18.0
+            },
+            "accuracy": 0.8197278911564626,
+            "macro avg": {
+              "precision": 0.7787523145559773,
+              "recall": 0.7048789173789175,
+              "f1-score": 0.7084046485948025,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.8361049991369962,
+              "recall": 0.8197278911564626,
+              "f1-score": 0.8077837591320842,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "SVM (scaled + PCA)": {
+      "mean_score": 0.861243087827912,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.9285555883981267,
+          "confusion_matrix": [
+            [
+              303,
+              1,
+              0,
+              61,
+              0,
+              0
+            ],
+            [
+              5,
+              485,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              213,
+              2,
+              0,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              237,
+              0,
+              0
+            ],
+            [
+              30,
+              0,
+              5,
+              0,
+              240,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8911764705882353,
+              "recall": 0.8301369863013699,
+              "f1-score": 0.8595744680851064,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.9938524590163934,
+              "recall": 0.9897959183673469,
+              "f1-score": 0.9918200408997955,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.9770642201834863,
+              "recall": 0.9861111111111112,
+              "f1-score": 0.9815668202764977,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.79,
+              "recall": 0.9875,
+              "f1-score": 0.8777777777777778,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 1.0,
+              "recall": 0.8727272727272727,
+              "f1-score": 0.9320388349514563,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9319041614123581,
+            "macro avg": {
+              "precision": 0.7753488582980191,
+              "recall": 0.7777118814178502,
+              "f1-score": 0.7737963236651056,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.9381544692574854,
+              "recall": 0.9319041614123581,
+              "f1-score": 0.9323658766393469,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.901838022165388,
+          "confusion_matrix": [
+            [
+              59,
+              4,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              5,
+              38,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              0,
+              20,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.7972972972972973,
+              "recall": 0.921875,
+              "f1-score": 0.855072463768116,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 0.9047619047619048,
+              "recall": 0.8837209302325582,
+              "f1-score": 0.8941176470588236,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.8,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.9230769230769231,
+              "recall": 1.0,
+              "f1-score": 0.96,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.8757763975155279,
+            "macro avg": {
+              "precision": 0.7708560208560208,
+              "recall": 0.745377099483204,
+              "f1-score": 0.7515316851378233,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.8882528696193291,
+              "recall": 0.8757763975155279,
+              "f1-score": 0.8738614689732227,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.9554484089382722,
+          "confusion_matrix": [
+            [
+              26,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              19,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              46,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              3,
+              57,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.896551724137931,
+              "recall": 0.9285714285714286,
+              "f1-score": 0.9122807017543859,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 1.0,
+              "recall": 0.95,
+              "f1-score": 0.9743589743589743,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.9019607843137255,
+              "recall": 1.0,
+              "f1-score": 0.9484536082474226,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.9827586206896551,
+              "recall": 0.9047619047619048,
+              "f1-score": 0.9421487603305785,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.9543147208121827,
+            "macro avg": {
+              "precision": 0.7968785215235519,
+              "recall": 0.7972222222222222,
+              "f1-score": 0.7962070074485602,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.9568905454707702,
+              "recall": 0.9543147208121827,
+              "f1-score": 0.9543922691193409,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.6327781673253644,
+          "confusion_matrix": [
+            [
+              474,
+              0,
+              12,
+              28,
+              0,
+              0
+            ],
+            [
+              51,
+              523,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              101,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              29,
+              0,
+              0
+            ],
+            [
+              19,
+              0,
+              0,
+              10,
+              577,
+              0
+            ],
+            [
+              49,
+              0,
+              0,
+              418,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.7993254637436762,
+              "recall": 0.9221789883268483,
+              "f1-score": 0.8563685636856369,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.9111498257839721,
+              "f1-score": 0.9535095715587967,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 0.8938053097345132,
+              "recall": 0.9181818181818182,
+              "f1-score": 0.905829596412556,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.05979381443298969,
+              "recall": 1.0,
+              "f1-score": 0.11284046692607004,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.984641638225256,
+              "recall": 0.9521452145214522,
+              "f1-score": 0.9681208053691275,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 467.0
+            },
+            "accuracy": 0.7408695652173913,
+            "macro avg": {
+              "precision": 0.6229277043560725,
+              "recall": 0.7839426411356817,
+              "f1-score": 0.6327781673253644,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.7311298807904818,
+              "recall": 0.7408695652173913,
+              "f1-score": 0.7291664230474326,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.8481759198985576,
+          "confusion_matrix": [
+            [
+              649,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              662,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              26,
+              323,
+              0,
+              11,
+              0
+            ],
+            [
+              45,
+              130,
+              72,
+              375,
+              119,
+              3
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              629,
+              0
+            ],
+            [
+              22,
+              13,
+              3,
+              0,
+              85,
+              445
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.9064245810055865,
+              "recall": 1.0,
+              "f1-score": 0.9509157509157509,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.7956730769230769,
+              "recall": 1.0,
+              "f1-score": 0.8862115127175368,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.8115577889447236,
+              "recall": 0.8972222222222223,
+              "f1-score": 0.8522427440633246,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 1.0,
+              "recall": 0.5040322580645161,
+              "f1-score": 0.6702412868632708,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.745260663507109,
+              "recall": 0.9984126984126984,
+              "f1-score": 0.8534599728629579,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 0.9933035714285714,
+              "recall": 0.7834507042253521,
+              "f1-score": 0.8759842519685039,
+              "support": 568.0
+            },
+            "accuracy": 0.8533075006919457,
+            "macro avg": {
+              "precision": 0.8753699469681778,
+              "recall": 0.8638529804874647,
+              "f1-score": 0.8481759198985576,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.8815047275385303,
+              "recall": 0.8533075006919457,
+              "f1-score": 0.8426576493424234,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.9006624202417637,
+          "confusion_matrix": [
+            [
+              30,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              25,
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              27,
+              0,
+              12,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              30,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              141,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              16
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.8823529411764706,
+              "recall": 1.0,
+              "f1-score": 0.9375,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 1.0,
+              "recall": 0.8333333333333334,
+              "f1-score": 0.9090909090909091,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 0.9642857142857143,
+              "recall": 0.675,
+              "f1-score": 0.7941176470588235,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.967741935483871,
+              "recall": 0.9090909090909091,
+              "f1-score": 0.9375,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.8924050632911392,
+              "recall": 0.986013986013986,
+              "f1-score": 0.9368770764119602,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.8888888888888888,
+              "recall": 0.8888888888888888,
+              "f1-score": 0.8888888888888888,
+              "support": 18.0
+            },
+            "accuracy": 0.9149659863945578,
+            "macro avg": {
+              "precision": 0.9326124238543473,
+              "recall": 0.8820545195545195,
+              "f1-score": 0.9006624202417637,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.9203789956745692,
+              "recall": 0.9149659863945578,
+              "f1-score": 0.9118141329319405,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    },
+    "Most-frequent baseline": {
+      "mean_score": 0.05999804874762218,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "macro_f1": 0.05910800644814616,
+          "confusion_matrix": [
+            [
+              0,
+              0,
+              0,
+              0,
+              365,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              490,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              216,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              240,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              275,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 365.0
+            },
+            "Ethylene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 490.0
+            },
+            "Ammonia": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 216.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 240.0
+            },
+            "Acetone": {
+              "precision": 0.1733921815889029,
+              "recall": 1.0,
+              "f1-score": 0.2955400322407308,
+              "support": 275.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.1733921815889029,
+            "macro avg": {
+              "precision": 0.02889869693148382,
+              "recall": 0.16666666666666666,
+              "f1-score": 0.049256672040121796,
+              "support": 1586.0
+            },
+            "weighted avg": {
+              "precision": 0.030064848636159082,
+              "recall": 0.1733921815889029,
+              "f1-score": 0.05124433093707501,
+              "support": 1586.0
+            }
+          }
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "macro_f1": 0.08431372549019608,
+          "confusion_matrix": [
+            [
+              0,
+              64,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              43,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 64.0
+            },
+            "Ethylene": {
+              "precision": 0.2670807453416149,
+              "recall": 1.0,
+              "f1-score": 0.4215686274509804,
+              "support": 43.0
+            },
+            "Ammonia": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 12.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 30.0
+            },
+            "Acetone": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 12.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.2670807453416149,
+            "macro avg": {
+              "precision": 0.044513457556935816,
+              "recall": 0.16666666666666666,
+              "f1-score": 0.07026143790849673,
+              "support": 161.0
+            },
+            "weighted avg": {
+              "precision": 0.07133212453223255,
+              "recall": 0.2670807453416149,
+              "f1-score": 0.11259286323224943,
+              "support": 161.0
+            }
+          }
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "macro_f1": 0.06751054852320675,
+          "confusion_matrix": [
+            [
+              0,
+              28,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              46,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              63,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 28.0
+            },
+            "Ethylene": {
+              "precision": 0.20304568527918782,
+              "recall": 1.0,
+              "f1-score": 0.33755274261603374,
+              "support": 40.0
+            },
+            "Ammonia": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 20.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 46.0
+            },
+            "Acetone": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 63.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.20304568527918782,
+            "macro avg": {
+              "precision": 0.0338409475465313,
+              "recall": 0.16666666666666666,
+              "f1-score": 0.05625879043600562,
+              "support": 197.0
+            },
+            "weighted avg": {
+              "precision": 0.041227550310494986,
+              "recall": 0.20304568527918782,
+              "f1-score": 0.06853862794234188,
+              "support": 197.0
+            }
+          }
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "macro_f1": 0.06657388077012294,
+          "confusion_matrix": [
+            [
+              0,
+              514,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              574,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              110,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              29,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              606,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              467,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 514.0
+            },
+            "Ethylene": {
+              "precision": 0.24956521739130436,
+              "recall": 1.0,
+              "f1-score": 0.39944328462073764,
+              "support": 574.0
+            },
+            "Ammonia": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 110.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 29.0
+            },
+            "Acetone": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 606.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 467.0
+            },
+            "accuracy": 0.24956521739130436,
+            "macro avg": {
+              "precision": 0.041594202898550724,
+              "recall": 0.16666666666666666,
+              "f1-score": 0.06657388077012294,
+              "support": 2300.0
+            },
+            "weighted avg": {
+              "precision": 0.062282797731568994,
+              "recall": 0.24956521739130436,
+              "f1-score": 0.09968715016187105,
+              "support": 2300.0
+            }
+          }
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "macro_f1": 0.051617933723196875,
+          "confusion_matrix": [
+            [
+              0,
+              649,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              662,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              360,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              744,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              630,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              568,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 649.0
+            },
+            "Ethylene": {
+              "precision": 0.1832272349847772,
+              "recall": 1.0,
+              "f1-score": 0.30970760233918126,
+              "support": 662.0
+            },
+            "Ammonia": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 360.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 744.0
+            },
+            "Acetone": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 630.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 568.0
+            },
+            "accuracy": 0.1832272349847772,
+            "macro avg": {
+              "precision": 0.030537872497462867,
+              "recall": 0.16666666666666666,
+              "f1-score": 0.051617933723196875,
+              "support": 3613.0
+            },
+            "weighted avg": {
+              "precision": 0.03357221964016676,
+              "recall": 0.1832272349847772,
+              "f1-score": 0.05674686763037309,
+              "support": 3613.0
+            }
+          }
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "macro_f1": 0.030864197530864196,
+          "confusion_matrix": [
+            [
+              0,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              30,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              40,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              33,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              143,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              18,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "per_class": {
+            "Ethanol": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 30.0
+            },
+            "Ethylene": {
+              "precision": 0.10204081632653061,
+              "recall": 1.0,
+              "f1-score": 0.18518518518518517,
+              "support": 30.0
+            },
+            "Ammonia": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 40.0
+            },
+            "Acetaldehyde": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 33.0
+            },
+            "Acetone": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 143.0
+            },
+            "Toluene": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 18.0
+            },
+            "accuracy": 0.10204081632653061,
+            "macro avg": {
+              "precision": 0.017006802721088437,
+              "recall": 0.16666666666666666,
+              "f1-score": 0.030864197530864196,
+              "support": 294.0
+            },
+            "weighted avg": {
+              "precision": 0.010412328196584757,
+              "recall": 0.10204081632653061,
+              "f1-score": 0.01889644746787604,
+              "support": 294.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "validation_regression": {
+    "Linear regression": {
+      "mean_score": 60.25709195410127,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "mae_ppmv": 81.79083792266873,
+          "rmse_ppmv": 107.03932613422168,
+          "r2": -0.9735876832489492
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "mae_ppmv": 158.51039533652968,
+          "rmse_ppmv": 299.3936029820877,
+          "r2": -15.193674946616074
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "mae_ppmv": 26.040898224314024,
+          "rmse_ppmv": 32.96501081891119,
+          "r2": 0.7852061630017112
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "mae_ppmv": 36.057092568415136,
+          "rmse_ppmv": 49.750231560140655,
+          "r2": 0.5036045848559186
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "mae_ppmv": 25.696077439031008,
+          "rmse_ppmv": 38.870254219214395,
+          "r2": 0.7710629456245688
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "mae_ppmv": 33.44725023364903,
+          "rmse_ppmv": 46.087988119199686,
+          "r2": 0.3547386555757852
+        }
+      ]
+    },
+    "Polynomial regression (degree 2)": {
+      "mean_score": 97.49228065957065,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "mae_ppmv": 83.75002427413982,
+          "rmse_ppmv": 138.6430087166958,
+          "r2": -2.3110492638506943
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "mae_ppmv": 403.65438565822274,
+          "rmse_ppmv": 1058.4149803121934,
+          "r2": -201.38221281647193
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "mae_ppmv": 23.006958181806638,
+          "rmse_ppmv": 44.1132959427461,
+          "r2": 0.6153600532307058
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "mae_ppmv": 19.803527131151533,
+          "rmse_ppmv": 28.087483535011746,
+          "r2": 0.8417793332658763
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "mae_ppmv": 26.054470367903136,
+          "rmse_ppmv": 38.542277931926854,
+          "r2": 0.7749100595498788
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "mae_ppmv": 28.6843183442,
+          "rmse_ppmv": 51.339827033771755,
+          "r2": 0.1993016187562967
+        }
+      ]
+    },
+    "SVR": {
+      "mean_score": 32.45148680074471,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "mae_ppmv": 35.9805554131123,
+          "rmse_ppmv": 49.213395774617794,
+          "r2": 0.5828076279849457
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "mae_ppmv": 68.7536392282252,
+          "rmse_ppmv": 104.86220938857187,
+          "r2": -0.9865449285649541
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "mae_ppmv": 15.422121452430785,
+          "rmse_ppmv": 31.974563596100516,
+          "r2": 0.7979194001321447
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "mae_ppmv": 22.48537973065257,
+          "rmse_ppmv": 29.270294770956237,
+          "r2": 0.8281728681981766
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "mae_ppmv": 25.620931748640828,
+          "rmse_ppmv": 38.565441914263076,
+          "r2": 0.7746394192820862
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "mae_ppmv": 26.446293231406592,
+          "rmse_ppmv": 41.01162591768638,
+          "r2": 0.48905503615885615
+        }
+      ]
+    },
+    "Median baseline": {
+      "mean_score": 67.99596854184793,
+      "folds": [
+        {
+          "validation_batch": 3,
+          "samples": 1586,
+          "mae_ppmv": 64.53341740226986,
+          "rmse_ppmv": 76.21648995945843,
+          "r2": -0.0006163193980777137
+        },
+        {
+          "validation_batch": 4,
+          "samples": 161,
+          "mae_ppmv": 70.80745341614907,
+          "rmse_ppmv": 76.0026151887417,
+          "r2": -0.04356007805965989
+        },
+        {
+          "validation_batch": 5,
+          "samples": 197,
+          "mae_ppmv": 71.57360406091371,
+          "rmse_ppmv": 84.26300378639844,
+          "r2": -0.4034251153907369
+        },
+        {
+          "validation_batch": 6,
+          "samples": 2300,
+          "mae_ppmv": 88.59565217391304,
+          "rmse_ppmv": 93.47413034352478,
+          "r2": -0.752348233790215
+        },
+        {
+          "validation_batch": 7,
+          "samples": 3613,
+          "mae_ppmv": 68.87724882369223,
+          "rmse_ppmv": 84.43396011238707,
+          "r2": -0.08022853824872356
+        },
+        {
+          "validation_batch": 8,
+          "samples": 294,
+          "mae_ppmv": 43.58843537414966,
+          "rmse_ppmv": 66.10841950350726,
+          "r2": -0.32761972659000893
+        }
+      ]
+    }
+  },
+  "final_test": {
+    "Combined": {
+      "samples": 4070,
+      "gas_coverage": {
+        "Ethanol": 661,
+        "Ethylene": 655,
+        "Ammonia": 700,
+        "Acetaldehyde": 675,
+        "Acetone": 678,
+        "Toluene": 701
+      },
+      "classification": {
+        "macro_f1": 0.7407927000096469,
+        "confusion_matrix": [
+          [
+            519,
+            0,
+            0,
+            87,
+            6,
+            49
+          ],
+          [
+            56,
+            550,
+            3,
+            37,
+            8,
+            1
+          ],
+          [
+            51,
+            20,
+            626,
+            3,
+            0,
+            0
+          ],
+          [
+            76,
+            0,
+            1,
+            391,
+            0,
+            207
+          ],
+          [
+            258,
+            0,
+            4,
+            4,
+            349,
+            63
+          ],
+          [
+            15,
+            0,
+            0,
+            123,
+            0,
+            563
+          ]
+        ],
+        "per_class": {
+          "Ethanol": {
+            "precision": 0.5323076923076923,
+            "recall": 0.7851739788199698,
+            "f1-score": 0.6344743276283619,
+            "support": 661.0
+          },
+          "Ethylene": {
+            "precision": 0.9649122807017544,
+            "recall": 0.8396946564885496,
+            "f1-score": 0.8979591836734694,
+            "support": 655.0
+          },
+          "Ammonia": {
+            "precision": 0.9873817034700315,
+            "recall": 0.8942857142857142,
+            "f1-score": 0.9385307346326837,
+            "support": 700.0
+          },
+          "Acetaldehyde": {
+            "precision": 0.6062015503875969,
+            "recall": 0.5792592592592593,
+            "f1-score": 0.5924242424242424,
+            "support": 675.0
+          },
+          "Acetone": {
+            "precision": 0.9614325068870524,
+            "recall": 0.5147492625368731,
+            "f1-score": 0.6705091258405379,
+            "support": 678.0
+          },
+          "Toluene": {
+            "precision": 0.637599093997735,
+            "recall": 0.8031383737517832,
+            "f1-score": 0.7108585858585859,
+            "support": 701.0
+          },
+          "accuracy": 0.7366093366093366,
+          "macro avg": {
+            "precision": 0.7816391379586437,
+            "recall": 0.7360502075236915,
+            "f1-score": 0.7407927000096469,
+            "support": 4070.0
+          },
+          "weighted avg": {
+            "precision": 0.7820723272672032,
+            "recall": 0.7366093366093366,
+            "f1-score": 0.7413576731583453,
+            "support": 4070.0
+          }
+        }
+      },
+      "regression": {
+        "mae_ppmv": 97.94812859830104,
+        "rmse_ppmv": 188.46484544660092,
+        "r2": 0.5000701739027628
+      }
+    },
+    "9": {
+      "samples": 470,
+      "gas_coverage": {
+        "Ethanol": 61,
+        "Ethylene": 55,
+        "Ammonia": 100,
+        "Acetaldehyde": 75,
+        "Acetone": 78,
+        "Toluene": 101
+      },
+      "classification": {
+        "macro_f1": 0.7509065506232454,
+        "confusion_matrix": [
+          [
+            60,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            55,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            100,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            74,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            2,
+            74,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            96,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "Ethanol": {
+            "precision": 0.9090909090909091,
+            "recall": 0.9836065573770492,
+            "f1-score": 0.9448818897637795,
+            "support": 61.0
+          },
+          "Ethylene": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 55.0
+          },
+          "Ammonia": {
+            "precision": 0.9803921568627451,
+            "recall": 1.0,
+            "f1-score": 0.9900990099009901,
+            "support": 100.0
+          },
+          "Acetaldehyde": {
+            "precision": 0.4277456647398844,
+            "recall": 0.9866666666666667,
+            "f1-score": 0.5967741935483871,
+            "support": 75.0
+          },
+          "Acetone": {
+            "precision": 1.0,
+            "recall": 0.9487179487179487,
+            "f1-score": 0.9736842105263158,
+            "support": 78.0
+          },
+          "Toluene": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 101.0
+          },
+          "accuracy": 0.7723404255319148,
+          "macro avg": {
+            "precision": 0.7195381217822564,
+            "recall": 0.8198318621269441,
+            "f1-score": 0.7509065506232454,
+            "support": 470.0
+          },
+          "weighted avg": {
+            "precision": 0.6778184808432155,
+            "recall": 0.7723404255319148,
+            "f1-score": 0.7071343174529174,
+            "support": 470.0
+          }
+        }
+      },
+      "regression": {
+        "mae_ppmv": 20.023582429269933,
+        "rmse_ppmv": 26.17201714484952,
+        "r2": 0.7176183198843966
+      }
+    },
+    "10": {
+      "samples": 3600,
+      "gas_coverage": {
+        "Ethanol": 600,
+        "Ethylene": 600,
+        "Ammonia": 600,
+        "Acetaldehyde": 600,
+        "Acetone": 600,
+        "Toluene": 600
+      },
+      "classification": {
+        "macro_f1": 0.7324888703350938,
+        "confusion_matrix": [
+          [
+            459,
+            0,
+            0,
+            86,
+            6,
+            49
+          ],
+          [
+            56,
+            495,
+            3,
+            37,
+            8,
+            1
+          ],
+          [
+            51,
+            20,
+            526,
+            3,
+            0,
+            0
+          ],
+          [
+            76,
+            0,
+            0,
+            317,
+            0,
+            207
+          ],
+          [
+            257,
+            0,
+            3,
+            2,
+            275,
+            63
+          ],
+          [
+            10,
+            0,
+            0,
+            27,
+            0,
+            563
+          ]
+        ],
+        "per_class": {
+          "Ethanol": {
+            "precision": 0.504950495049505,
+            "recall": 0.765,
+            "f1-score": 0.6083499005964215,
+            "support": 600.0
+          },
+          "Ethylene": {
+            "precision": 0.9611650485436893,
+            "recall": 0.825,
+            "f1-score": 0.8878923766816144,
+            "support": 600.0
+          },
+          "Ammonia": {
+            "precision": 0.9887218045112782,
+            "recall": 0.8766666666666667,
+            "f1-score": 0.9293286219081273,
+            "support": 600.0
+          },
+          "Acetaldehyde": {
+            "precision": 0.6716101694915254,
+            "recall": 0.5283333333333333,
+            "f1-score": 0.5914179104477612,
+            "support": 600.0
+          },
+          "Acetone": {
+            "precision": 0.9515570934256056,
+            "recall": 0.4583333333333333,
+            "f1-score": 0.6186726659167604,
+            "support": 600.0
+          },
+          "Toluene": {
+            "precision": 0.637599093997735,
+            "recall": 0.9383333333333334,
+            "f1-score": 0.7592717464598786,
+            "support": 600.0
+          },
+          "accuracy": 0.7319444444444444,
+          "macro avg": {
+            "precision": 0.7859339508365565,
+            "recall": 0.7319444444444444,
+            "f1-score": 0.7324888703350938,
+            "support": 3600.0
+          },
+          "weighted avg": {
+            "precision": 0.7859339508365565,
+            "recall": 0.7319444444444444,
+            "f1-score": 0.7324888703350939,
+            "support": 3600.0
+          }
+        }
+      },
+      "regression": {
+        "mae_ppmv": 108.12161101481341,
+        "rmse_ppmv": 200.16686353613497,
+        "r2": 0.4750854992185781
+      }
+    }
+  },
+  "pca_variance_ratio": [
+    0.4808096468047858,
+    0.19687031874701938
+  ]
+}

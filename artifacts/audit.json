@@ -1,0 +1,560 @@
+{
+  "batches": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "valid_rows": 13910,
+  "source_rows": 13910,
+  "features_per_valid_row": 128,
+  "invalid_rows": [],
+  "discrepancies": [
+    "Batch 1, Ethanol: 90 valid rows; UCI lists 83.",
+    "Batch 1, Ethylene: 98 valid rows; UCI lists 30.",
+    "Batch 1, Ammonia: 83 valid rows; UCI lists 70.",
+    "Batch 1, Acetaldehyde: 30 valid rows; UCI lists 98.",
+    "Batch 1, Acetone: 70 valid rows; UCI lists 90.",
+    "Batch 2, Ethanol: 164 valid rows; UCI lists 100.",
+    "Batch 2, Ethylene: 334 valid rows; UCI lists 109.",
+    "Batch 2, Ammonia: 100 valid rows; UCI lists 532.",
+    "Batch 2, Acetaldehyde: 109 valid rows; UCI lists 334.",
+    "Batch 2, Acetone: 532 valid rows; UCI lists 164.",
+    "Batch 3, Ethanol: 365 valid rows; UCI lists 216.",
+    "Batch 3, Ethylene: 490 valid rows; UCI lists 240.",
+    "Batch 3, Ammonia: 216 valid rows; UCI lists 275.",
+    "Batch 3, Acetaldehyde: 240 valid rows; UCI lists 490.",
+    "Batch 3, Acetone: 275 valid rows; UCI lists 365.",
+    "Batch 4, Ethanol: 64 valid rows; UCI lists 12.",
+    "Batch 4, Ethylene: 43 valid rows; UCI lists 30.",
+    "Batch 4, Acetaldehyde: 30 valid rows; UCI lists 43.",
+    "Batch 4, Acetone: 12 valid rows; UCI lists 64.",
+    "Batch 5, Ethanol: 28 valid rows; UCI lists 20.",
+    "Batch 5, Ethylene: 40 valid rows; UCI lists 46.",
+    "Batch 5, Ammonia: 20 valid rows; UCI lists 63.",
+    "Batch 5, Acetaldehyde: 46 valid rows; UCI lists 40.",
+    "Batch 5, Acetone: 63 valid rows; UCI lists 28.",
+    "Batch 6, Ethanol: 514 valid rows; UCI lists 110.",
+    "Batch 6, Ethylene: 574 valid rows; UCI lists 29.",
+    "Batch 6, Ammonia: 110 valid rows; UCI lists 606.",
+    "Batch 6, Acetaldehyde: 29 valid rows; UCI lists 574.",
+    "Batch 6, Acetone: 606 valid rows; UCI lists 514.",
+    "Batch 7, Ethanol: 649 valid rows; UCI lists 360.",
+    "Batch 7, Ethylene: 662 valid rows; UCI lists 744.",
+    "Batch 7, Ammonia: 360 valid rows; UCI lists 630.",
+    "Batch 7, Acetaldehyde: 744 valid rows; UCI lists 662.",
+    "Batch 7, Acetone: 630 valid rows; UCI lists 649.",
+    "Batch 8, Ethanol: 30 valid rows; UCI lists 40.",
+    "Batch 8, Ethylene: 30 valid rows; UCI lists 33.",
+    "Batch 8, Ammonia: 40 valid rows; UCI lists 143.",
+    "Batch 8, Acetaldehyde: 33 valid rows; UCI lists 30.",
+    "Batch 8, Acetone: 143 valid rows; UCI lists 30.",
+    "Batch 9, Ethanol: 61 valid rows; UCI lists 100.",
+    "Batch 9, Ethylene: 55 valid rows; UCI lists 75.",
+    "Batch 9, Ammonia: 100 valid rows; UCI lists 78.",
+    "Batch 9, Acetaldehyde: 75 valid rows; UCI lists 55.",
+    "Batch 9, Acetone: 78 valid rows; UCI lists 61.",
+    "Ethanol range: observed [2.5, 600.0] ppmv; UCI summary lists [10, 600] ppmv.",
+    "Ethylene range: observed [2.5, 300.0] ppmv; UCI summary lists [10, 300] ppmv.",
+    "Ammonia range: observed [2.5, 1000.0] ppmv; UCI summary lists [50, 1000] ppmv.",
+    "Acetaldehyde range: observed [2.5, 300.0] ppmv; UCI summary lists [5, 500] ppmv.",
+    "Acetone range: observed [10.0, 1000.0] ppmv; UCI summary lists [12, 1000] ppmv.",
+    "Toluene range: observed [1.0, 230.0] ppmv; UCI summary lists [10, 100] ppmv."
+  ],
+  "coverage": [
+    {
+      "batch": 1,
+      "gas": "Ethanol",
+      "count": 90,
+      "min_ppmv": 10.0,
+      "max_ppmv": 275.0
+    },
+    {
+      "batch": 1,
+      "gas": "Ethylene",
+      "count": 98,
+      "min_ppmv": 10.0,
+      "max_ppmv": 275.0
+    },
+    {
+      "batch": 1,
+      "gas": "Ammonia",
+      "count": 83,
+      "min_ppmv": 50.0,
+      "max_ppmv": 1000.0
+    },
+    {
+      "batch": 1,
+      "gas": "Acetaldehyde",
+      "count": 30,
+      "min_ppmv": 10.0,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 1,
+      "gas": "Acetone",
+      "count": 70,
+      "min_ppmv": 25.0,
+      "max_ppmv": 500.0
+    },
+    {
+      "batch": 1,
+      "gas": "Toluene",
+      "count": 74,
+      "min_ppmv": 5.0,
+      "max_ppmv": 75.0
+    },
+    {
+      "batch": 2,
+      "gas": "Ethanol",
+      "count": 164,
+      "min_ppmv": 10.0,
+      "max_ppmv": 600.0
+    },
+    {
+      "batch": 2,
+      "gas": "Ethylene",
+      "count": 334,
+      "min_ppmv": 10.0,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 2,
+      "gas": "Ammonia",
+      "count": 100,
+      "min_ppmv": 100.0,
+      "max_ppmv": 500.0
+    },
+    {
+      "batch": 2,
+      "gas": "Acetaldehyde",
+      "count": 109,
+      "min_ppmv": 50.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 2,
+      "gas": "Acetone",
+      "count": 532,
+      "min_ppmv": 12.0,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 2,
+      "gas": "Toluene",
+      "count": 5,
+      "min_ppmv": 75.0,
+      "max_ppmv": 75.0
+    },
+    {
+      "batch": 3,
+      "gas": "Ethanol",
+      "count": 365,
+      "min_ppmv": 10.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 3,
+      "gas": "Ethylene",
+      "count": 490,
+      "min_ppmv": 25.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 3,
+      "gas": "Ammonia",
+      "count": 216,
+      "min_ppmv": 100.0,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 3,
+      "gas": "Acetaldehyde",
+      "count": 240,
+      "min_ppmv": 25.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 3,
+      "gas": "Acetone",
+      "count": 275,
+      "min_ppmv": 50.0,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 3,
+      "gas": "Toluene",
+      "count": 0,
+      "min_ppmv": null,
+      "max_ppmv": null
+    },
+    {
+      "batch": 4,
+      "gas": "Ethanol",
+      "count": 64,
+      "min_ppmv": 50.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 4,
+      "gas": "Ethylene",
+      "count": 43,
+      "min_ppmv": 100.0,
+      "max_ppmv": 100.0
+    },
+    {
+      "batch": 4,
+      "gas": "Ammonia",
+      "count": 12,
+      "min_ppmv": 250.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 4,
+      "gas": "Acetaldehyde",
+      "count": 30,
+      "min_ppmv": 100.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 4,
+      "gas": "Acetone",
+      "count": 12,
+      "min_ppmv": 250.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 4,
+      "gas": "Toluene",
+      "count": 0,
+      "min_ppmv": null,
+      "max_ppmv": null
+    },
+    {
+      "batch": 5,
+      "gas": "Ethanol",
+      "count": 28,
+      "min_ppmv": 100.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 5,
+      "gas": "Ethylene",
+      "count": 40,
+      "min_ppmv": 50.0,
+      "max_ppmv": 225.0
+    },
+    {
+      "batch": 5,
+      "gas": "Ammonia",
+      "count": 20,
+      "min_ppmv": 250.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 5,
+      "gas": "Acetaldehyde",
+      "count": 46,
+      "min_ppmv": 200.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 5,
+      "gas": "Acetone",
+      "count": 63,
+      "min_ppmv": 175.0,
+      "max_ppmv": 500.0
+    },
+    {
+      "batch": 5,
+      "gas": "Toluene",
+      "count": 0,
+      "min_ppmv": null,
+      "max_ppmv": null
+    },
+    {
+      "batch": 6,
+      "gas": "Ethanol",
+      "count": 514,
+      "min_ppmv": 10.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 6,
+      "gas": "Ethylene",
+      "count": 574,
+      "min_ppmv": 10.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 6,
+      "gas": "Ammonia",
+      "count": 110,
+      "min_ppmv": 50.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 6,
+      "gas": "Acetaldehyde",
+      "count": 29,
+      "min_ppmv": 50.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 6,
+      "gas": "Acetone",
+      "count": 606,
+      "min_ppmv": 50.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 6,
+      "gas": "Toluene",
+      "count": 467,
+      "min_ppmv": 10.0,
+      "max_ppmv": 100.0
+    },
+    {
+      "batch": 7,
+      "gas": "Ethanol",
+      "count": 649,
+      "min_ppmv": 2.5,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 7,
+      "gas": "Ethylene",
+      "count": 662,
+      "min_ppmv": 2.5,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 7,
+      "gas": "Ammonia",
+      "count": 360,
+      "min_ppmv": 2.5,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 7,
+      "gas": "Acetaldehyde",
+      "count": 744,
+      "min_ppmv": 2.5,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 7,
+      "gas": "Acetone",
+      "count": 630,
+      "min_ppmv": 10.0,
+      "max_ppmv": 300.0
+    },
+    {
+      "batch": 7,
+      "gas": "Toluene",
+      "count": 568,
+      "min_ppmv": 1.0,
+      "max_ppmv": 230.0
+    },
+    {
+      "batch": 8,
+      "gas": "Ethanol",
+      "count": 30,
+      "min_ppmv": 10.0,
+      "max_ppmv": 10.0
+    },
+    {
+      "batch": 8,
+      "gas": "Ethylene",
+      "count": 30,
+      "min_ppmv": 10.0,
+      "max_ppmv": 10.0
+    },
+    {
+      "batch": 8,
+      "gas": "Ammonia",
+      "count": 40,
+      "min_ppmv": 10.0,
+      "max_ppmv": 120.0
+    },
+    {
+      "batch": 8,
+      "gas": "Acetaldehyde",
+      "count": 33,
+      "min_ppmv": 100.0,
+      "max_ppmv": 120.0
+    },
+    {
+      "batch": 8,
+      "gas": "Acetone",
+      "count": 143,
+      "min_ppmv": 25.0,
+      "max_ppmv": 500.0
+    },
+    {
+      "batch": 8,
+      "gas": "Toluene",
+      "count": 18,
+      "min_ppmv": 10.0,
+      "max_ppmv": 10.0
+    },
+    {
+      "batch": 9,
+      "gas": "Ethanol",
+      "count": 61,
+      "min_ppmv": 10.0,
+      "max_ppmv": 10.0
+    },
+    {
+      "batch": 9,
+      "gas": "Ethylene",
+      "count": 55,
+      "min_ppmv": 10.0,
+      "max_ppmv": 10.0
+    },
+    {
+      "batch": 9,
+      "gas": "Ammonia",
+      "count": 100,
+      "min_ppmv": 100.0,
+      "max_ppmv": 120.0
+    },
+    {
+      "batch": 9,
+      "gas": "Acetaldehyde",
+      "count": 75,
+      "min_ppmv": 100.0,
+      "max_ppmv": 100.0
+    },
+    {
+      "batch": 9,
+      "gas": "Acetone",
+      "count": 78,
+      "min_ppmv": 100.0,
+      "max_ppmv": 100.0
+    },
+    {
+      "batch": 9,
+      "gas": "Toluene",
+      "count": 101,
+      "min_ppmv": 10.0,
+      "max_ppmv": 10.0
+    },
+    {
+      "batch": 10,
+      "gas": "Ethanol",
+      "count": 600,
+      "min_ppmv": 2.5,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 10,
+      "gas": "Ethylene",
+      "count": 600,
+      "min_ppmv": 10.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 10,
+      "gas": "Ammonia",
+      "count": 600,
+      "min_ppmv": 50.0,
+      "max_ppmv": 1000.0
+    },
+    {
+      "batch": 10,
+      "gas": "Acetaldehyde",
+      "count": 600,
+      "min_ppmv": 10.0,
+      "max_ppmv": 250.0
+    },
+    {
+      "batch": 10,
+      "gas": "Acetone",
+      "count": 600,
+      "min_ppmv": 50.0,
+      "max_ppmv": 1000.0
+    },
+    {
+      "batch": 10,
+      "gas": "Toluene",
+      "count": 600,
+      "min_ppmv": 1.0,
+      "max_ppmv": 100.0
+    }
+  ],
+  "concentration_ranges": [
+    {
+      "gas": "Ethanol",
+      "observed_ppmv": [
+        2.5,
+        600.0
+      ],
+      "uci_summary_ppmv": [
+        10,
+        600
+      ]
+    },
+    {
+      "gas": "Ethylene",
+      "observed_ppmv": [
+        2.5,
+        300.0
+      ],
+      "uci_summary_ppmv": [
+        10,
+        300
+      ]
+    },
+    {
+      "gas": "Ammonia",
+      "observed_ppmv": [
+        2.5,
+        1000.0
+      ],
+      "uci_summary_ppmv": [
+        50,
+        1000
+      ]
+    },
+    {
+      "gas": "Acetaldehyde",
+      "observed_ppmv": [
+        2.5,
+        300.0
+      ],
+      "uci_summary_ppmv": [
+        5,
+        500
+      ]
+    },
+    {
+      "gas": "Acetone",
+      "observed_ppmv": [
+        10.0,
+        1000.0
+      ],
+      "uci_summary_ppmv": [
+        12,
+        1000
+      ]
+    },
+    {
+      "gas": "Toluene",
+      "observed_ppmv": [
+        1.0,
+        230.0
+      ],
+      "uci_summary_ppmv": [
+        10,
+        100
+      ]
+    }
+  ]
+}

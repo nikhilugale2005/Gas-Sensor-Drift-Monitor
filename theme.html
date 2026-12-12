@@ -1,0 +1,41 @@
+<style>
+.stMain {
+  background: radial-gradient(ellipse at 8% 0%, #36236988, transparent 48%),
+              radial-gradient(ellipse at 95% 35%, #014c6270, transparent 50%), #090e23;
+}
+.stMain .block-container {padding-top:4rem; max-width:90rem}
+.stMain h1 {
+  background: radial-gradient(circle at 90% 160%, transparent 0 95px, #ffffff22 96px 97px, transparent 98px 130px, #ffffff22 131px 132px, transparent 133px 165px, #ffffff22 166px 167px, transparent 168px),
+              linear-gradient(112deg,#732abc,#4338c5 48%,#006b91 85%,#008978);
+  border-radius:1.15rem;
+  padding:1.2rem 1.5rem;margin-bottom:.8rem;
+  color:white;
+  letter-spacing:-.035em;
+}
+.st-key-navigation button {background:#171e40; min-height:2.8rem; font-weight:600}
+.st-key-navigation button:nth-of-type(1) {--accent:#996aff;--fill:#6934cf}
+.st-key-navigation button:nth-of-type(2) {--accent:#47dbff;--fill:#00648f}
+.st-key-navigation button:nth-of-type(3) {--accent:#ff9acc;--fill:#ae236f}
+.st-key-navigation button:nth-of-type(4) {--accent:#ffbf66;--fill:#994514}
+.st-key-navigation button {border-bottom:3px solid var(--accent)}
+.st-key-navigation button:is(:hover,[aria-checked=true]) {background:var(--fill) !important;color:white !important;border-color:var(--accent) !important}
+.st-key-reading {background:linear-gradient(145deg,#322255,#191a38);border-color:#7052a5}
+.st-key-prediction {background:linear-gradient(130deg,#18274a,#112938);border-color:#315770}
+.st-key-profile {background:linear-gradient(120deg,#1d1b40,#101f37);border-color:#464775}
+[data-testid="stMetric"] {
+  background:linear-gradient(120deg,#113e50,#12445180);
+  color:#60f7dd;border:1px solid #248c91;padding:1rem;border-radius:.9rem;
+}
+[data-testid="stColumn"]:nth-child(even):not(:has([data-testid="stColumn"])) [data-testid="stMetric"] {
+  background:linear-gradient(120deg,#492149,#352142);
+  border-color:#ac5285;color:#ff9aca;
+}
+[data-testid="stColumn"]:nth-child(3) [data-testid="stMetric"] {
+  background:#472d25;border-color:#cb7b42;color:#ffbe76;
+}
+[data-testid="stMetricLabel"] p {color:#f4f4ff}
+[data-testid="stMetricValue"] {font-size:clamp(1.25rem,2.4vw,2rem);font-weight:700;color:inherit}
+[data-testid="stMetricValue"] div {white-space:normal;overflow-wrap:anywhere}
+@media(max-width:640px){.stMain h1 {font-size:1.6rem;padding:1rem}.stMain .block-container{padding-top:3.6rem}}
+</style>
+
